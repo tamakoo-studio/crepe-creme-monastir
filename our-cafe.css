@@ -1,0 +1,302 @@
+/* ============================================================
+   Crêpe Crème Monastir — Our Café page (v5)
+   Rebuilt to the 7 reference screenshots.
+   Loaded after styles.css + home.css; scoped to body.ourcafe.
+   ============================================================ */
+
+.ourcafe main{padding-top:84px}
+
+/* ---------- shared bits ---------- */
+.oc-eyebrow-rule{
+  display:flex;align-items:center;gap:14px;
+  font-size:.64rem;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--h-gold-deep);margin:0 0 22px;font-weight:500;
+}
+.oc-eyebrow-rule::before{content:"";height:1px;width:44px;background:var(--h-gold);opacity:.6;flex-shrink:0}
+.oc-eyebrow-rule.center{justify-content:center}
+.oc-eyebrow-rule.center::after{content:"";height:1px;width:44px;background:var(--h-gold);opacity:.6;flex-shrink:0}
+
+.oc-play{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:74px;height:74px;border-radius:50%;
+  background:rgba(20,14,10,.42);border:1px solid rgba(255,255,255,.5);
+  display:grid;place-items:center;color:#fff;
+  backdrop-filter:blur(3px);transition:background .35s var(--ease),transform .35s var(--ease);
+  z-index:3;
+}
+.oc-play:hover{background:rgba(20,14,10,.66);transform:translate(-50%,-50%) scale(1.06)}
+.oc-play svg{width:20px;height:20px;fill:currentColor;margin-left:3px}
+
+/* ============================================================
+   1. HERO
+   ============================================================ */
+.oc-hero{
+  position:relative;min-height:min(78vh,660px);
+  display:flex;align-items:center;overflow:hidden;
+  background:var(--h-dark);
+}
+.oc-hero-bg{position:absolute;inset:0;z-index:0}
+.oc-hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.oc-hero-bg::after{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(90deg,rgba(18,12,8,.86) 0%,rgba(18,12,8,.62) 46%,rgba(18,12,8,.34) 100%),
+    linear-gradient(180deg,rgba(18,12,8,.42) 0%,rgba(18,12,8,.18) 40%,rgba(18,12,8,.72) 100%);
+}
+.oc-hero .wrap{position:relative;z-index:2;padding-top:70px;padding-bottom:70px}
+.oc-hero .oc-eyebrow-rule{color:var(--h-gold)}
+.oc-hero .oc-eyebrow-rule::before{background:var(--h-gold)}
+.oc-hero h1{
+  color:#fff;font-size:clamp(2.5rem,5.6vw,4.4rem);
+  line-height:1.06;max-width:16ch;margin-bottom:22px;
+}
+.oc-hero h1 em{color:var(--h-gold);font-style:italic}
+.oc-hero p{
+  color:rgba(255,255,255,.82);max-width:52ch;
+  font-size:1.02rem;line-height:1.8;
+}
+.oc-hero .oc-play{left:auto;right:8%;top:50%;transform:translateY(-50%)}
+.oc-hero .oc-play:hover{transform:translateY(-50%) scale(1.06)}
+
+/* ============================================================
+   2. ABOUT — arched image + story
+   ============================================================ */
+.oc-about{padding:104px 0;background:var(--h-cream)}
+.oc-about-grid{
+  display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+  gap:72px;align-items:center;
+}
+.oc-arch{
+  position:relative;border-radius:999px 999px 18px 18px;overflow:hidden;
+  box-shadow:0 34px 70px -34px rgba(46,33,26,.5);
+  aspect-ratio:4/5;background:var(--h-cream-2);
+}
+.oc-arch img{width:100%;height:100%;object-fit:cover}
+.oc-arch::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(18,12,8,.06) 0%,rgba(18,12,8,0) 45%,rgba(18,12,8,.5) 100%);
+}
+.oc-arch-label{
+  position:absolute;left:26px;bottom:24px;z-index:3;
+  font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;
+  color:rgba(255,255,255,.9);
+}
+.oc-arch-note{
+  position:absolute;right:-6px;top:16%;z-index:4;
+  font-family:var(--serif);font-style:italic;font-size:1.05rem;
+  color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5);
+  display:flex;flex-direction:column;align-items:flex-end;gap:2px;
+  pointer-events:none;
+}
+.oc-arch-note svg{width:52px;height:34px;stroke:#fff;fill:none;stroke-width:1.4;opacity:.9}
+
+.oc-about h2{
+  font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.14;
+  margin-bottom:26px;max-width:20ch;
+}
+.oc-about h2 em{color:var(--h-gold-deep);font-style:italic}
+.oc-about p{
+  color:var(--h-muted);font-size:1rem;line-height:1.85;
+  margin-bottom:18px;max-width:60ch;
+}
+.oc-about p:last-child{margin-bottom:0}
+
+/* ============================================================
+   3. STATS BAND
+   ============================================================ */
+.oc-stats{padding:0 0 96px;background:var(--h-cream)}
+.oc-stats-grid{
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.35fr);
+  gap:56px;align-items:center;
+}
+.oc-stats-media{position:relative}
+.oc-stats-media img{
+  width:100%;aspect-ratio:2/1;object-fit:cover;
+  border-radius:18px;box-shadow:0 26px 60px -34px rgba(46,33,26,.5);
+}
+.oc-rating-card{
+  position:absolute;left:-18px;bottom:-26px;
+  background:var(--h-dark);color:#fff;
+  border-radius:16px;padding:20px 26px;min-width:150px;
+  box-shadow:0 22px 44px -22px rgba(0,0,0,.6);
+  text-align:center;
+}
+.oc-rating-card strong{
+  display:block;font-family:var(--serif);font-size:2.1rem;line-height:1;
+  color:#fff;margin-bottom:6px;
+}
+.oc-rating-card span{
+  font-size:.54rem;letter-spacing:.24em;text-transform:uppercase;
+  color:rgba(255,255,255,.62);
+}
+.oc-stats-list{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  align-items:center;
+}
+.oc-stat{
+  text-align:center;padding:6px 10px;
+  border-left:1px solid var(--h-line-soft);
+}
+.oc-stat:first-child{border-left:0}
+.oc-stat strong{
+  display:block;font-family:var(--serif);font-size:clamp(1.7rem,2.6vw,2.3rem);
+  line-height:1;color:var(--h-ink);margin-bottom:10px;
+}
+.oc-stat span{
+  font-size:.54rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--h-muted);line-height:1.6;display:block;
+}
+
+/* ============================================================
+   4. WHAT WE BELIEVE
+   ============================================================ */
+.oc-believe{padding:100px 0;background:var(--h-cream-2)}
+.oc-believe-head{text-align:center;max-width:640px;margin:0 auto 52px}
+.oc-believe-head h2{
+  font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.14;
+}
+.oc-believe-head h2 em{color:var(--h-gold-deep);font-style:italic}
+.oc-believe-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.oc-belief{
+  background:#fff;border-radius:16px;padding:30px 24px 28px;
+  box-shadow:0 2px 16px rgba(46,33,26,.05);
+  transition:transform .4s var(--ease),box-shadow .4s var(--ease);
+}
+.oc-belief:hover{transform:translateY(-5px);box-shadow:0 22px 44px -26px rgba(46,33,26,.4)}
+.oc-belief-ico{
+  width:46px;height:46px;border-radius:50%;
+  background:rgba(192,161,118,.16);
+  display:grid;place-items:center;margin-bottom:20px;
+}
+.oc-belief-ico svg{width:21px;height:21px;stroke:var(--h-gold-deep);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.oc-belief h3{font-size:1.12rem;line-height:1.25;margin-bottom:10px}
+.oc-belief p{font-size:.84rem;line-height:1.7;color:var(--h-muted)}
+
+/* ============================================================
+   5. ATMOSPHERE — 3 portrait cards
+   ============================================================ */
+.oc-atmos{padding:100px 0;background:var(--h-cream)}
+.oc-atmos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.oc-atmos-card{
+  position:relative;border-radius:18px;overflow:hidden;
+  aspect-ratio:3/4;display:block;
+  box-shadow:0 20px 50px -30px rgba(46,33,26,.5);
+}
+.oc-atmos-card img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .8s var(--ease);
+}
+.oc-atmos-card:hover img{transform:scale(1.05)}
+.oc-atmos-card::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(18,12,8,0) 38%,rgba(18,12,8,.72) 100%);
+}
+.oc-atmos-body{position:absolute;left:24px;right:24px;bottom:24px;z-index:2;color:#fff}
+.oc-atmos-body span{
+  display:block;font-size:.54rem;letter-spacing:.26em;text-transform:uppercase;
+  color:rgba(255,255,255,.72);margin-bottom:8px;
+}
+.oc-atmos-body h3{font-size:1.3rem;color:#fff;line-height:1.2}
+
+/* ============================================================
+   6. A DAY WITH US — timeline + hours card
+   ============================================================ */
+.oc-day{padding:100px 0 110px;background:var(--h-cream-2)}
+.oc-day-grid{
+  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);
+  gap:64px;align-items:start;
+}
+.oc-day h2{
+  font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.14;
+  margin-bottom:44px;max-width:18ch;
+}
+.oc-day h2 em{color:var(--h-gold-deep);font-style:italic}
+.oc-timeline{position:relative;padding-left:34px}
+.oc-timeline::before{
+  content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;
+  background:var(--h-line);
+}
+.oc-tl-item{position:relative;padding-bottom:34px}
+.oc-tl-item:last-child{padding-bottom:0}
+.oc-tl-item::before{
+  content:"";position:absolute;left:-34px;top:7px;
+  width:11px;height:11px;border-radius:50%;
+  background:var(--h-gold);box-shadow:0 0 0 4px var(--h-cream-2);
+}
+.oc-tl-time{
+  font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--h-gold-deep);font-weight:500;display:block;margin-bottom:6px;
+}
+.oc-tl-item h3{font-size:1.16rem;margin-bottom:6px}
+.oc-tl-item p{font-size:.88rem;line-height:1.7;color:var(--h-muted);max-width:44ch}
+
+.oc-hours{
+  background:var(--h-dark);color:#fff;border-radius:18px;
+  padding:38px 34px;position:relative;
+  box-shadow:0 30px 60px -34px rgba(0,0,0,.6);
+}
+.oc-hours-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:8px}
+.oc-hours h3{font-size:1.5rem;color:#fff}
+.oc-hours-head svg{width:20px;height:20px;stroke:var(--h-gold);fill:none;stroke-width:1.5;flex-shrink:0;margin-top:4px}
+.oc-hours-sub{
+  font-size:.78rem;color:rgba(255,255,255,.55);margin-bottom:22px;
+}
+.oc-hours .open-pill{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--h-gold);margin-bottom:18px;
+}
+.oc-hours .open-pill i{
+  width:6px;height:6px;border-radius:50%;background:var(--h-gold);
+  box-shadow:0 0 0 3px rgba(192,161,118,.22);
+}
+.oc-hours .hours-list{margin-top:0}
+.oc-hours .hours-row{
+  border-bottom:1px solid rgba(255,255,255,.1);
+  color:rgba(255,255,255,.86);font-size:.86rem;padding:10px 0;
+}
+.oc-hours .hours-row .day{color:rgba(255,255,255,.7)}
+.oc-hours .hours-row .time{color:#fff}
+.oc-hours .hours-row.today{color:#fff}
+.oc-hours .hours-row.today .day::after{color:var(--h-gold)}
+.oc-hours-note{
+  font-size:.72rem;line-height:1.6;color:rgba(255,255,255,.45);
+  margin-top:18px;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:1024px){
+  .oc-about-grid{gap:48px}
+  .oc-stats-grid{grid-template-columns:1fr;gap:56px}
+  .oc-stats-list{grid-template-columns:repeat(2,1fr);gap:26px 0}
+  .oc-stat:nth-child(3){border-left:0}
+  .oc-believe-grid{grid-template-columns:repeat(2,1fr)}
+  .oc-day-grid{grid-template-columns:1fr;gap:48px}
+}
+@media (max-width:820px){
+  .ourcafe main{padding-top:72px}
+  .oc-hero{min-height:auto}
+  .oc-hero .wrap{padding-top:64px;padding-bottom:64px}
+  .oc-hero .oc-play{display:none}
+  .oc-about{padding:72px 0}
+  .oc-about-grid{grid-template-columns:1fr;gap:40px}
+  .oc-arch{max-width:420px;margin:0 auto}
+  .oc-arch-note{right:8px}
+  .oc-stats{padding-bottom:72px}
+  .oc-rating-card{left:12px;bottom:-20px;padding:16px 20px;min-width:130px}
+  .oc-rating-card strong{font-size:1.7rem}
+  .oc-believe,.oc-atmos,.oc-day{padding:72px 0}
+  .oc-atmos-grid{grid-template-columns:1fr;gap:16px}
+  .oc-atmos-card{aspect-ratio:4/3}
+  .oc-hours{padding:30px 24px}
+}
+@media (max-width:560px){
+  .oc-believe-grid{grid-template-columns:1fr}
+  .oc-stats-list{grid-template-columns:1fr 1fr}
+  .oc-stat{padding:6px 4px}
+  .oc-stat span{font-size:.5rem;letter-spacing:.14em}
+  .oc-timeline{padding-left:28px}
+  .oc-tl-item::before{left:-28px}
+}

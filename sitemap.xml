@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/images/dish-marrakech.jpg</image:loc>
+      <image:title>Crêpe Marrakech at Crêpe Crème Monastir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/images/dish-framboise-pistache.jpg</image:loc>
+      <image:title>Crêpe Framboise Pistache at Crêpe Crème Monastir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/images/dish-cheesecake-pistache.jpg</image:loc>
+      <image:title>Cheesecake Pistache at Crêpe Crème Monastir</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/menu.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/images/dish-marrakech.jpg</image:loc>
+      <image:title>Crêpe Marrakech on the Crêpe Crème Monastir menu</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/our-cafe.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/images/dish-framboise-pistache.jpg</image:loc>
+      <image:title>Crêpe Framboise Pistache at Crêpe Crème Monastir</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/gallery.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/images/gal-1.jpg</image:loc>
+      <image:title>Inside Crêpe Crème Monastir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/images/gal-2.jpg</image:loc>
+      <image:title>Crêpe Crème Monastir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/images/gal-3.jpg</image:loc>
+      <image:title>Everyday moments at Crêpe Crème Monastir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/images/gal-4.jpg</image:loc>
+      <image:title>Behind the counter at Crêpe Crème Monastir</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/visit-us.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://crepe-creme-monastir-0x0v31o2.teamily.run/images/gal-4.jpg</image:loc>
+      <image:title>Inside Crêpe Crème Monastir</image:title>
+    </image:image>
+  </url>
+
+</urlset>
